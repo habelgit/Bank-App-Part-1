@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bank App UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>Bank App</h1>
+
+    <div class="balance-card">
+      <h2>Balance</h2>
+      <p>$0.00</p>
+    </div>
+
+    <div class="card">
+      <h3>Add Transaction</h3>
+      <input type="text" placeholder="Description">
+      <input type="number" placeholder="Amount">
+
+      <div class="buttons">
+        <button type="button" onclick="showIncome()">Income</button>
+        <button type="button" class="expense" onclick="showExpense()">Expense</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Transaction History</h3>
+      <ul id="list">
+        <li class="income">Salary +$500</li>
+        <li class="expense">Food -$100</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
